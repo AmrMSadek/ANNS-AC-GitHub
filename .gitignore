@@ -1,0 +1,18 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.mlapp~
+*.mlapp.autosave
+
+# Generated build folders
+slprj/
+codegen/
+
+# Local settings and event logs
+AIModelPath.mat
+ANNS_EventLogging.mat
+ImportedFiles/
+
+# Operating-system files
+Thumbs.db
+.DS_Store
